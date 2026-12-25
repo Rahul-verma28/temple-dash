@@ -20,5 +20,3 @@ android/
 release/
 *.log
 
-# Local editor / assistant settings
-.claude/settings.local.json

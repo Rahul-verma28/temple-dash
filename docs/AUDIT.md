@@ -228,4 +228,4 @@ Target: a **steady 60 fps on High** on your phone, with Medium and Low as the fa
 4. Optional: **Mixamo** (Adobe login) for faster animation clips, and a **Freesound** account for ambience.
 5. Later: a release keystore, and Play Games or Firebase accounts for cloud save, the leaderboard and crash reporting.
 
-During this audit I created one small file, `.claude/launch.json` (a local web server setting used only to test the web export). Nothing else in the project was changed.
+During this audit I created one small local web server setting, used only to test the web export. Nothing else in the project was changed.
