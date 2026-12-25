@@ -15,12 +15,13 @@ The Raven runner and the beast chaser were made with Tripo.
 - [ ] Check that your Tripo plan allows commercial use and private ownership of the models you generated.
 - If it doesn't, tell me and I'll swap in free (CC0) models.
 
-## 3. Host the privacy policy
-- [ ] In `docs/store/privacy_site/index.html`, replace both `CONTACT_EMAIL` with the email you want shown publicly.
-- [ ] Put it online. The easiest options:
-  - **GitHub Pages:** make a new public repository, upload `index.html`, then go to Settings → Pages → deploy from the main branch.
-  - **Google Sites:** paste in the text.
-- [ ] Copy the public URL. The Play Console asks for it.
+## 3. Website, privacy policy and terms (done)
+The game's website is live on GitHub Pages, built from the `website/` folder:
+- Home: https://rahul-verma28.github.io/temple-dash/
+- Privacy Policy: https://rahul-verma28.github.io/temple-dash/privacy.html (paste this into the Play Console)
+- Terms of Service: https://rahul-verma28.github.io/temple-dash/terms.html
+
+Contact on both pages goes to the repo's GitHub Issues, so no email is shown publicly. If you'd rather show an email, ask me to add it.
 
 ## 4. Build the signed upload file
 In PowerShell, in the project folder:
@@ -41,7 +42,7 @@ powershell -ExecutionPolicy Bypass -File tools\make_release.ps1
   - the feature graphic `docs/store/feature_graphic.png`;
   - the screenshots `docs/store/screenshots/*.png`.
 - [ ] Content rating, data safety, target audience and ads ("No ads"): the answers are in `docs/store/listing.md`.
-- [ ] Privacy policy URL from step 3.
+- [ ] Privacy policy URL: https://rahul-verma28.github.io/temple-dash/privacy.html
 
 ## 6. Closed test, then production
 - [ ] New personal developer accounts must run a **closed test with at least 12 testers for 14 days in a row** before they can apply for production access.

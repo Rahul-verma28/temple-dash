@@ -12,4 +12,6 @@ Temple Dash does not collect, store on a server, or share any personal informati
 
 If this ever changes (for example if ads or online leaderboards are added), this policy will be updated before the change is released.
 
-Contact: [your contact email]
+Contact: https://github.com/Rahul-verma28/temple-dash/issues
+
+The published version is https://rahul-verma28.github.io/temple-dash/privacy.html (source: `website/privacy.html`).

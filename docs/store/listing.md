@@ -45,8 +45,12 @@ No ads. No internet needed. No pay-to-win.
 - Encrypted in transit: not applicable (no network). Data deletion: uninstalling removes everything.
 
 ## Still needed from you
-- Developer account (one-time USD 25) and your contact email
-- The privacy policy hosted at a public URL (Google Sites, GitHub Pages or similar)
+- Developer account (one-time USD 25) and a contact email for the store listing
+
+## Links (live)
+- Website: https://rahul-verma28.github.io/temple-dash/
+- Privacy policy: https://rahul-verma28.github.io/temple-dash/privacy.html
+- Terms of service: https://rahul-verma28.github.io/temple-dash/terms.html
 ## Store graphics (ready)
 - App icon 512×512: `docs/store/icon_512.png`
 - Feature graphic 1024×500: `docs/store/feature_graphic.png`

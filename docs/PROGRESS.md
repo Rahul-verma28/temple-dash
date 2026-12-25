@@ -236,3 +236,13 @@ Test commands:
   - The only permission requested is VIBRATE.
   - The release build opens to the menu.
 - The release build ignores test flags, so the bot can't run on the phone. Lag on the phone still needs a human playtest.
+
+## Website (26 Dec 2026)
+- `website/` is a static site published on GitHub Pages at https://rahul-verma28.github.io/temple-dash/. It has `.gdignore`, so it stays out of the game build.
+- Pages:
+  - Home: hero, the five worlds, set pieces and power-ups, screenshots and a privacy note.
+  - `privacy.html`: Privacy Policy.
+  - `terms.html`: Terms of Service.
+- Fonts are self-hosted and there are no cookies or analytics. Contact goes to GitHub Issues.
+- It replaces the one-page `docs/store/privacy_site` draft.
+- To publish changes, push the folder to the `gh-pages` branch: `git subtree push --prefix website origin gh-pages`.
